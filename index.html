@@ -1,11 +1,126 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="PT-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEXUS</title>
+    <title>NEXUM</title>
+    <link rel="stylesheet" href="Style.css">
 </head>
+
 <body>
-    
+    <header class="cabecalho">
+        <a href="index.html" class="logo">
+            <img src="assets/logo-primary.svg" alt="Nexum">
+        </a>
+
+        <nav class="menu-principal" aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="cadastro_mentores.html">Encontrar mentores</a>
+        </nav>
+
+        <div class="menu-acesso">
+            <a href="login.html" class="link-entrar">Entrar</a>
+            <a href="cadastro_alunos.html" class="botao-cadastro">
+                Cadastrar-se
+            </a>
+        </div>
+
+    </header>
+    <main>
+        <section class="apresentacao">
+            <span class="apresentacao-destaque">
+                Ninguém aprende sozinho.
+            </span>
+
+            <h1>Conecte conhecimento.<br>Transforme seu futuro.</h1>
+
+            <p>
+                Encontre mentores voluntários para esclarecer dúvidas,
+                compartilhar experiências e avançar nos seus estudos.
+            </p>
+
+            <div class="apresentacao-acoes">
+                <a href="cadastro_alunos.html" class="botao-principal">
+                    Quero aprender
+                </a>
+
+                <a href="cadastro_mentores.html" class="botao-secundario">
+                    Quero ser mentor
+                </a>
+            </div>
+        </section>
+
+        <section class="courses">
+            <h2>Cursos Disponíveis</h2>
+
+            <div class="faixa-cursos">
+                <ul class="lista-cursos">
+                    <li>Curso de Matemática</li>
+                    <li>Curso de Física</li>
+                    <li>Curso de Química</li>
+                    <li>Curso de Biologia</li>
+                    <li>Curso de Redação</li>
+                    <li>Curso de Português</li>
+                    <li>Curso de História</li>
+                    <li>Curso de Programação</li>
+                </ul>
+            </div>
+        </section>
+
+            <section class="como-funciona" id="como-funciona">
+                <h2>Como funciona</h2>
+                <p>Seu próximo passo começa com uma conexão.</p>
+
+                <div class="etapas">
+                    <article class="etapa">
+                        <span class="etapa-numero">01</span>
+                        <h3>Crie seu perfil</h3>
+                        <p>Conte seus interesses e o que você quer aprender.</p>
+                    </article>
+
+                    <article class="etapa">
+                        <span class="etapa-numero">02</span>
+                        <h3>Encontre um mentor</h3>
+                        <p>Conheça pessoas dispostas a compartilhar conhecimento.</p>
+                    </article>
+
+                    <article class="etapa">
+                        <span class="etapa-numero">03</span>
+                        <h3>Aprenda junto</h3>
+                        <p>Esclareça dúvidas e avance nos estudos com orientação.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="feedback">
+                <div class="parte-inferior">
+                    <h2>Envie seu Feedback</h2>
+                    <form action="/api/feedback" method="POST">
+                        <label for="name">Nome:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="message">Mensagem:</label>
+                        <textarea id="message" name="message" required></textarea>
+
+                        <button type="submit">Enviar Feedback</button>
+                    </form>
+                </div>
+            </section>
+
+            <body>
+                <nav class="navigation-rodape-inferior">
+                    <ul>
+
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+    </main>
 </body>
+
 </html>
