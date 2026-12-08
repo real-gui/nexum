@@ -5,27 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro | Alunos</title>
-    <link rel="stylesheet" href="Style.css">
+
+    <link rel="stylesheet" href="cadastros.css">
 </head>
 
-<body>
+<body class="pagina-cadastro">
 
     <header class="topo-navegacao">
-        <div class="logo">
-            <a href="index.html">Nexum</a>
-             <img src="assets/logo-primary.svg" alt="Nexum">
-        </div>
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="cadastro_mentores.html">Explorar Mentores</a>
-            <a href="cadastro_alunos.html">Explorar alunos</a>
-            <a href="feedback.html">Feedback</a>
-            <a href="simulador_agenda.html">Agenda</a>
-
-            <button type="button" id="toggle-tema" aria-label="Alternar tema">🌙 Modo Escuro</button>
-        </nav>
+        <a class="marca-cadastro" href="index.html" aria-label="Nexum, início"><img src="assets/logo nexum.jpeg" alt="" width="44" height="44"><span>nexum</span></a>
+        <nav aria-label="Navegação do cadastro"><a href="index.html">Voltar ao início</a><a class="acesso-conta" href="entrar.html">Já tenho uma conta</a></nav>
     </header>
-
+    <section class="boas-vindas" aria-labelledby="titulo-boas-vindas">
+        <div><span class="selo-cadastro">NINGUÉM APRENDERÁ SOZINHO</span><h2 id="titulo-boas-vindas">Seu próximo passo começa<br>com uma conexão.</h2><p>Traga suas dúvidas. Encontre apoio. Descubra novas possibilidades.</p></div>
+        <div class="conexoes-cadastro" aria-hidden="true"><svg viewBox="0 0 320 140" fill="none"><path d="M20 100C100 100 110 15 160 65S245 110 300 30"/><path d="M20 100C130 145 210 0 300 30"/><circle cx="20" cy="100" r="7"/><circle cx="160" cy="65" r="12"/><circle cx="300" cy="30" r="7"/></svg><span>Aprender é uma troca.</span></div>
+    </section>
     <main class="container-cadastro">
 
 
@@ -188,7 +181,7 @@
 
                 <article class="aluno-card preview-card">
                     <div class="card-header">
-                        <img src="https://via.placeholder.com/80" alt="Avatar preview" id="preview-foto"
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' fill='%23FBF4E9'/%3E%3Ccircle cx='40' cy='29' r='13' fill='%23591D3B'/%3E%3Cpath d='M14 76a26 26 0 0 1 52 0' fill='%23591D3B'/%3E%3C/svg%3E" alt="Avatar preview" id="preview-foto"
                             class="aluno-avatar">
                         <span class="badge-status">Novo Aluno</span>
                     </div>

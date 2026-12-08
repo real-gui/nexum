@@ -1,136 +1,119 @@
 <!DOCTYPE html>
-<html lang="PT-BR">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEXUM</title>
-    <link rel="stylesheet" href="Style.css">
+    <title>NEXUM | Ninguém aprende sozinho</title>
+    <link rel="stylesheet" href="home.css">
 </head>
 
 <body>
     <header class="cabecalho">
-        <a href="index.html" class="logo">
-            <img src="assets/logo nexum.jpeg" alt="Nexum">
-        </a>
-
-        <nav class="menu-principal" aria-label="Menu principal">
-            <a href="index.html">Início</a>
-            <a href="#como-funciona">Como funciona</a>
-            <a href="cadastro_mentores.html">Encontrar mentores</a>
-        </nav>
-
-        <div class="menu-acesso">
-            <a href="entrar.html" class="link-entrar">Entrar</a>
-            <a href="cadastro_alunos.html" class="botao-cadastro">
-                Cadastrar-se
-            </a>
-        </div>
-
+        <a href="index.html" class="logo" aria-label="Nexum, início"><img src="assets/logo nexum.jpeg" alt="" width="44"
+                height="44"><span>nexum</span></a>
+        <nav class="menu-principal" aria-label="Menu principal"><a href="cadastro_mentores.html">Encontrar
+                mentores</a><a href="#como-funciona">Como funciona</a><a href="#sobre-nos">Sobre nós</a></nav>
+        <div class="menu-acesso"><a href="entrar.html" class="botao contorno">Entrar</a><a href="cadastro_alunos.html"
+                class="botao vinho">Cadastrar-se</a></div>
     </header>
     <main>
-        <section class="apresentacao">
-            <span class="apresentacao-destaque">
-                Ninguém aprende sozinho.
-            </span>
-
-            <h1>Conecte conhecimento.<br>Transforme seu futuro.</h1>
-
-            <p>
-                Encontre mentores voluntários para esclarecer dúvidas,
-                compartilhar experiências e avançar nos seus estudos.
-            </p>
-
-            <div class="apresentacao-acoes">
-                <a href="cadastro_alunos.html" class="botao-principal">
-                    Quero aprender
-                </a>
-
-                <a href="cadastro_mentores.html" class="botao-secundario">
-                    Quero ser mentor
-                </a>
-
-                <a href="feedback.html" class="botao-secundario">
-                    Feedback
-                </a>
+        <section class="apresentacao" aria-labelledby="titulo-principal">
+            <div>
+                <h1 id="titulo-principal">A educação é a arma mais poderosa que você pode usar para mudar o mundo.</h1>
+                <p class="autoria">— Nelson Mandela, 2003</p>
+                <div class="acoes"><a href="cadastro_alunos.html" class="botao vinho">Quero aprender</a><a
+                        href="cadastro_mentores.html" class="botao amarelo">Quero ensinar</a></div>
+            </div>
+            <div class="painel-logo" aria-hidden="true"><img src="assets/logo nexum.jpeg" alt="" width="340"
+                    height="275"></div>
+        </section>
+        <section class="faixa-mentor" aria-labelledby="titulo-mentor">
+            <div class="faixa-conteudo">
+                <div>
+                    <h2 id="titulo-mentor">Deseja ser um mentor?</h2>
+                    <p>Compartilhe o que você sabe e ajude um estudante a seguir em frente.</p>
+                </div><a href="cadastro_mentores.html" class="botao amarelo">Seja mentor</a>
             </div>
         </section>
+        <section class="secao" aria-labelledby="titulo-cursos">
+            <h2 id="titulo-cursos">Cursos disponíveis</h2>
 
-        <section class="courses">
-            <h2>Cursos Disponíveis</h2>
+            <div class="faixa-cursos" tabindex="0"
+                aria-label="Lista de cursos. Foque ou passe o mouse para pausar.">
+                <div class="trilho-cursos">
+            <ul class="lista-cursos">
+                <li>Matemática</li>
+                <li>Física</li>
+                <li>Química</li>
+                <li>Biologia</li>
+                <li>Redação</li>
+                <li>Português</li>
+                <li>História</li>
+                <li>Programação</li>
+                <li>Inglês</li>
+                <li>Espanhol</li>
+                <li>Filosofia</li>
+                <li>Sociologia</li>
+                <li>Geografia</li>
+                <li>Artes</li>
+            </ul>
 
-            <div class="faixa-cursos">
-                <ul class="lista-cursos">
-                    <li> Matemática</li>
-                    <li> Física</li>
-                    <li> Química</li>
-                    <li> Biologia</li>
-                    <li> Redação</li>
-                    <li> Português</li>
-                    <li> História</li>
-                    <li> Programação</li>
-                    <li> Inglês</li>
-                    <li> Espanhol</li>
-                    <li> Filosofia</li>
-                    <li> Sociologia</li>
-                    <li> Geografia</li>
-                    <li> Artes</li>
-                </ul>
+            <ul class="lista-cursos">
+                <li>Matemática</li>
+                <li>Física</li>
+                <li>Química</li>
+                <li>Biologia</li>
+                <li>Redação</li>
+                <li>Português</li>
+                <li>História</li>
+                <li>Programação</li>
+                <li>Inglês</li>
+                <li>Espanhol</li>
+                <li>Filosofia</li>
+                <li>Sociologia</li>
+                <li>Geografia</li>
+                <li>Artes</li>
+            </ul>
+        </div>
+    </div>
+</section>
+        <section class="secao divisoria" id="como-funciona" aria-labelledby="titulo-etapas">
+            <h2 id="titulo-etapas">Como funciona</h2>
+            <p>Seu próximo passo começa com uma conexão.</p>
+            <div class="etapas">
+                <article><span>01</span>
+                    <h3>Crie seu perfil</h3>
+                    <p>Conte seus interesses e o que você quer aprender.</p>
+                </article>
+                <article><span>02</span>
+                    <h3>Encontre um mentor</h3>
+                    <p>Conheça pessoas dispostas a compartilhar conhecimento.</p>
+                </article>
+                <article><span>03</span>
+                    <h3>Aprenda junto</h3>
+                    <p>Esclareça dúvidas e avance nos estudos com orientação.</p>
+                </article>
             </div>
         </section>
-
-            <section class="como-funciona" id="como-funciona">
-                <h2>Como funciona</h2>
-                <p>Seu próximo passo começa com uma conexão.</p>
-
-                <div class="etapas">
-                    <article class="etapa">
-                        <span class="etapa-numero">01</span>
-                        <h3>Crie seu perfil</h3>
-                        <p>Conte seus interesses e o que você quer aprender.</p>
-                    </article>
-
-                    <article class="etapa">
-                        <span class="etapa-numero">02</span>
-                        <h3>Encontre um mentor</h3>
-                        <p>Conheça pessoas dispostas a compartilhar conhecimento.</p>
-                    </article>
-
-                    <article class="etapa">
-                        <span class="etapa-numero">03</span>
-                        <h3>Aprenda junto</h3>
-                        <p>Esclareça dúvidas e avance nos estudos com orientação.</p>
-                    </article>
-                </div>
-            </section>
-
-            <section class="feedback">
-                <div class="parte-inferior">
-                    <h2>Envie seu Feedback</h2>
-                    <form action="/api/feedback" method="POST">
-                        <label for="name">Nome:</label>
-                        <input type="text" id="name" name="name" required>
-
-                        <label for="email">E-mail:</label>
-                        <input type="email" id="email" name="email" required>
-
-                        <label for="message">Mensagem:</label>
-                        <textarea id="message" name="message" required></textarea>
-
-                        <button type="submit">Enviar Feedback</button>
-                    </form>
-                </div>
-            </section>
-
-            <body>
-                <nav class="navigation-rodape-inferior">
-                    <ul>
-
-                        <li><a href="feedback.html">Feedback</a></li>
-                        <li><a href="contato.html">Contato</a></li>
-                    </ul>
-                </nav>
+        <section class="secao divisoria" id="sobre-nos" aria-labelledby="titulo-sobre">
+            <h2 id="titulo-sobre">Ninguém aprende sozinho.</h2>
+            <p>A Nexum aproxima estudantes e mentores voluntários para esclarecer dúvidas, trocar experiências e ampliar
+                o acesso ao conhecimento.</p>
+        </section>
+        <section class="secao divisoria feedback" aria-labelledby="titulo-feedback">
+            <h2 id="titulo-feedback">Envie seu feedback</h2>
+            <form action="/api/feedback" method="POST"><label for="name">Nome</label><input type="text" id="name"
+                    name="name" autocomplete="name" required><label for="email">E-mail</label><input type="email"
+                    id="email" name="email" autocomplete="email" required><label for="message">Mensagem</label><textarea
+                    id="message" name="message" rows="5" required></textarea><button type="submit"
+                    class="botao vinho">Enviar feedback</button></form>
+        </section>
     </main>
+    <footer class="rodape">
+        <p>Nexum — Ninguém aprende sozinho.</p>
+        <nav aria-label="Links do rodapé"><a href="feedback.html">Feedback</a><a href="contato.html">Contato</a></nav>
+    </footer>
 </body>
 
 </html>
