@@ -327,3 +327,363 @@ body {
         grid-template-columns: 1fr;
     }
 }
+:root {
+    --primary: #591D3B;
+    --secondary: #FBF4E9;
+    --dark: #1A0A12;
+    --white: #FFFFFF;
+    --font-primary: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--secondary);
+    color: var(--dark);
+    font-family: var(--font-primary);
+}
+
+a {
+    color: var(--primary);
+    text-underline-offset: 4px;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 4px;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 6%;
+    border-bottom: 1px solid #591d3b26;
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: -2px;
+    text-decoration: none;
+}
+
+.voltar {
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.pagina-login {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 72px;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 64px 24px;
+}
+
+.mensagem-login {
+    padding: 48px 36px;
+    border-radius: 24px;
+    background: var(--primary);
+    color: var(--secondary);
+}
+
+.identificador {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.mensagem-login h1 {
+    margin: 32px 0 24px;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.mensagem-login p {
+    margin: 0;
+    line-height: 1.8;
+}
+
+.area-login {
+    width: 100%;
+    max-width: 420px;
+}
+
+.area-login > .identificador {
+    color: var(--primary);
+}
+
+.area-login h2 {
+    margin: 16px 0 12px;
+    color: var(--primary);
+    font-size: 32px;
+    letter-spacing: -1px;
+}
+
+.descricao {
+    margin: 0 0 32px;
+    line-height: 1.6;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo input {
+    width: 100%;
+    min-width: 0;
+    padding: 14px 16px;
+    border: 1px solid #bda5b1;
+    border-radius: 10px;
+    background: var(--white);
+    color: var(--dark);
+}
+
+.campo-senha {
+    position: relative;
+}
+
+.campo-senha input {
+    padding-right: 90px;
+}
+
+.campo-senha button {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    padding: 6px;
+    border: 0;
+    background: transparent;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.recuperar {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    font-size: 13px;
+}
+
+#login-status {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#login-status:empty {
+    display: none;
+}
+
+.botao-entrar {
+    width: 100%;
+    margin-top: 24px;
+    padding: 15px;
+    border: 0;
+    border-radius: 28px;
+    background: var(--primary);
+    color: var(--white);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-entrar:hover {
+    background: var(--dark);
+}
+
+.criar-conta {
+    margin-top: 28px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.criar-conta a {
+    font-weight: bold;
+}
+
+.cadastro-mentor {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+}
+
+@media (max-width: 760px) {
+    .pagina-login {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 36px;
+        padding-top: 32px;
+    }
+
+    .mensagem-login {
+        width: 100%;
+        max-width: 420px;
+        padding: 28px;
+    }
+
+    .mensagem-login h1 {
+        font-size: 32px;
+        margin-top: 20px;
+    }
+}
+.pagina-login {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+    align-items: center;
+    gap: 64px;
+    width: min(1100px, calc(100% - 40px));
+    margin: 64px auto;
+    padding: 0;
+}
+
+.pagina-login .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.pagina-login .campo label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.pagina-login .campo input {
+    width: 100%;
+    min-width: 0;
+    height: 50px;
+    padding: 12px 16px;
+    border: 1px solid #bda5b1;
+    border-radius: 10px;
+    background: var(--white);
+    color: var(--dark);
+    font: inherit;
+}
+
+.pagina-login .campo-senha {
+    position: relative;
+}
+
+.pagina-login .campo-senha input {
+    padding-right: 90px;
+}
+
+.pagina-login #mostrar-senha {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    padding: 6px;
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pagina-login .botao-entrar {
+    display: block;
+    width: 100%;
+    margin-top: 24px;
+    padding: 15px;
+    border: none;
+    border-radius: 28px;
+    background: var(--primary);
+    color: var(--white);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pagina-login .cadastro-mentor,
+.pagina-login .botao-mentores {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+}
+
+@media (max-width: 760px) {
+    .pagina-login {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin: 32px auto;
+    }
+}
+.pagina-login .campo-senha {
+    position: relative;
+    width: 100%;
+}
+
+.pagina-login .campo-senha input {
+    padding-right: 56px;
+}
+
+.pagina-login #mostrar-senha {
+    position: absolute;
+    top: 50%;
+    right: 6px;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--primary);
+    cursor: pointer;
+}
+.campo-senha {
+    position: relative;
+}
+
+.campo-senha input {
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 52px;
+}
+
+.campo-senha #mostrar-senha {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #591D3B;
+    cursor: pointer;
+}

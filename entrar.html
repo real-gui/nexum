@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | NEXUM</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <a href="index.html" class="voltar">
+            Voltar ao início
+        </a>
+    </header>
+
+    <main class="pagina-login">
+        <aside class="mensagem-login">
+            <span class="identificador">NINGUÉM APRENDERÁ SOZINHO</span>
+
+            <h1>Conecte conhecimento.<br>Transforme seu futuro.</h1>
+
+            <p>
+                Encontre mentores voluntários para esclarecer dúvidas,
+                compartilhar experiências e avançar nos seus estudos.
+            </p>
+        </aside>
+
+        <section class="formulario-login" aria-labelledby="titulo-login">
+            <h2 id="titulo-login">Entrar</h2>
+
+            <p class="descricao">
+                Acesse sua conta para continuar aprendendo com nossos mentores voluntários.
+            </p>
+
+            <form id="form-login">
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+                </div>
+
+                                <div class="campo">
+                    <label for="senha">Senha</label>
+
+                    <div class="campo-senha">
+                        <input
+                            type="password"
+                            id="senha"
+                            name="senha"
+                            placeholder="Digite sua senha"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="mostrar-senha"
+                            aria-label="Mostrar senha"
+                            aria-controls="senha"
+                            aria-pressed="false"
+                        >
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                aria-hidden="true"
+                            >
+                                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    id="risco-olho"
+                                    d="M3 3L21 21"
+                                    style="display: none"
+                                />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <a href="recuperar-senha.html" class="recuperar">
+                    Esqueceu sua senha?
+                </a>
+
+                <button type="submit" class="botao-entrar">
+                    Entrar
+                </button>
+
+                <p id="login-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="criar-conta">
+                Não tem uma conta?
+                <a href="cadastro_alunos.html">Cadastre-se</a>
+            </p>
+
+            <a href="cadastro_mentores.html" class="botao-mentores">
+                Quero ser mentor
+            </a>
+        </section>
+    </main>
+
+    <script src="login.js"></script>
+</body>
+</html>
